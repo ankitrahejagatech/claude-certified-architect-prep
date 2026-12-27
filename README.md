@@ -114,6 +114,7 @@ Don't waste time on any of it.
 | mominurr: mock exam | 60 questions, 120-min timer, per-domain performance analytics | [github.com/mominurr/cca-f-mock-exam](https://github.com/mominurr/cca-f-mock-exam) |
 | SpillwaveSolutions: Jupyter notebooks | 9 notebooks, 234 tests, architectural patterns by scenario | [github.com/SpillwaveSolutions/cca-exam-prep-customer-support](https://github.com/SpillwaveSolutions/cca-exam-prep-customer-support) |
 | CCA Prep: study guide + flashcards | Full study guide across all 5 domains, plus cheat sheet, quiz, mock exam, and flashcards. Free | [claudecertprep.com](https://claudecertprep.com) |
+| hculap: CCAR-F question bank | Unofficial Markdown practice grouped by domain, with answers and explanations folded away until you open them | [questions on GitHub](https://github.com/hculap/claude-certified-architect-practice-exam/blob/main/questions/ccar-f.md) |
 | Anthropic official | Skilljar courses + exam registration | [anthropic.skilljar.com](https://anthropic.skilljar.com) |
 
 ---
